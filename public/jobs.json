@@ -1,1 +1,39 @@
-[]
+[
+  {
+    "id": "immatics:L2pvYi9UdWViaW5nZW4tR2VybWFueS9TYW1wbGUtTWFuYWdlbWVudC1TcGVjaWFsaXN0LV9KUjEwMDc3NC0x",
+    "company": {
+      "id": "immatics",
+      "name": "Immatics",
+      "careersUrl": "https://immatics.wd3.myworkdayjobs.com/Immatics_External"
+    },
+    "title": "Specialist Sample Management*",
+    "location": "Tuebingen (Germany)",
+    "workplace": "unknown",
+    "employmentType": null,
+    "department": null,
+    "team": null,
+    "url": "https://immatics.wd3.myworkdayjobs.com/job/Tuebingen-Germany/Sample-Management-Specialist-_JR100774-1",
+    "applyUrl": "https://immatics.wd3.myworkdayjobs.com/job/Tuebingen-Germany/Sample-Management-Specialist-_JR100774-1",
+    "description": {
+      "text": "OVERVIEW We are currently seeking a Specialist Sample Management* to join our Tissue and Cell Biology department in Tuebingen, Germany. Working with colleagues in Germany and the US, you will help coordinate and track commercially procured human tissue samples and clinical trial patient samples across our preclinical research and clinical departments. Your careful organization and documentation will contribute to our mission of delivering novel PRAME immunotherapies to patients with cancer. This position is offered on a fixed-term contract for 24 months. YOUR MISSION Your main responsibilities will include but are not limited to the following tasks: Coordinate sample receipt, packaging, and shipments to and from clinical sites, external partners, and Immatics departments. Maintain sample trackers to provide an accurate overview of expected, received, and analyzed samples. Maintain paper-based documentation in accordance with Good Clinical Practice (GCP) requirements and extract relevant information from patient pathology reports. Support routine laboratory activities, particularly sample processing, storage, and archiving. YOUR PROFILE You have completed training as a BTA, MTA/MTLA or CTA, or hold a Bachelor’s or Master’s degree in a life science, biomedical or related field. Ideally, you have experience in sample logistics, sample tracking, laboratory operations or GCP-compliant documentation. Familiarity with SOP-driven work, data integrity, sample traceability and accurate documentation is highly valued. Good written and spoken English is required; German language skills are an advantage. You work in a structured, proactive and detail-oriented manner, organizing your tasks independently and managing priorities effectively. You place great importance on accurate and traceable documentation and enjoy contributing to reliable and efficient laboratory processes. As a collaborative and dependable team player, you communicate effectively, support colleagues and adapt well to changing priorities and responsibilities. WHY US? We are the global leader in precision targeting of PRAME. Driven by our mission to make an impact on the lives of patients with cancer, we are a committed and inspired team and cherish the collegial, highly motivated, and family-friendly atmosphere within Immatics. We offer an innovative and collaborative environment where employees are empowered to contribute to groundbreaking cancer therapies and further their professional growth. To support their well-being, we provide opportunities for continuous learning, a company-sponsored pension scheme, childcare support, and our flexible “Two Out of Three” benefits concept, which allows employees to receive subsidies for two of the following options: EGYM Wellpass, JobRad, and JobTicket. NOTICE *We value diversity and inclusion. Immatics N.V. and all Immatics subsidiaries are equal opportunity employers that evaluate qualified applicants without regard to race, color, national origin, religion, sex, age, marital status, disability, veteran status, sexual orientation, gender identity, or other characteristics protected by law. ABOUT IMMATICS Immatics is committed to making a meaningful impact on the lives of patients with cancer. We are the global leader in precision targeting of PRAME, a target expressed in more than 50 cancers. Our cutting-edge science and robust clinical pipeline form the broadest PRAME franchise with the most PRAME indications and modalities, spanning TCR T-cell therapies and TCR bispecifics.",
+      "html": null
+    },
+    "source": {
+      "kind": "workday_inpage_fetch",
+      "raw": {
+        "externalPath": "/job/Tuebingen-Germany/Sample-Management-Specialist-_JR100774-1"
+      }
+    },
+    "postedAt": "Posted 8 Days Ago",
+    "scrapedAt": "2026-12-03T06:01:50.440Z",
+    "language": "en",
+    "locationParsed": {
+      "raw": "Tuebingen (Germany)",
+      "country": "Germany",
+      "region": null,
+      "city": "Tuebingen"
+    },
+    "locationConfidence": "medium",
+    "workplaceConfidence": "low"
+  }
+]
