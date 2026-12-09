@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-08T17:38:31.786Z",
+  "scrapedAt": "2026-12-09T19:51:06.899Z",
   "enabledCompanies": [
     {
       "id": "immatics",
@@ -43,7 +43,7 @@
     }
   ],
   "scrapedValidByCompany": {
-    "immatics": 0,
+    "immatics": 8,
     "gsk": 0,
     "pfizer": 0,
     "jnj": 0,
@@ -52,10 +52,14 @@
     "sanofi": 0,
     "astrazeneca": 0
   },
-  "totalBeforeLangFilter": 0,
-  "totalAfterLangFilter": 0,
-  "byCompanyBeforeLangFilter": {},
-  "byCompanyAfterLangFilter": {},
+  "totalBeforeLangFilter": 8,
+  "totalAfterLangFilter": 8,
+  "byCompanyBeforeLangFilter": {
+    "immatics": 8
+  },
+  "byCompanyAfterLangFilter": {
+    "immatics": 8
+  },
   "langPolicy": {
     "keep": [
       "en",
